@@ -13,6 +13,7 @@ redirect_from:
 "*" Indicates the corresponding author, and "_" indicates that the first author is a student under my supervision.
 
 ## 2027
+  * [__ICLR 2027__] <span style="text-decoration: underline;">Jiatian Cao</span>, Mengqi Wang, Yichen Zhang, __Jinduo Liu*__. ReSight: Controlled Visual Reactivation after Multimodal Unlearning. _The Fifteenth International Conference on Learning Representations (ICLR-27)_, 2027. (<span style="color: red;">CCF A</span>)
   * [__KDD 2027__] <span style="text-decoration: underline;">Yilin Lu</span>, __Jinduo Liu*__, Junzhong Ji, Zhihao Su, Han Lv, Bo Lei. TreatEC: Foundation Model-guided Effective Connectivity Learning for Personalized Treatment Response Prediction. _The 33rd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD-27)_, 2027. (<span style="color: red;">CCF A</span>)
   * [__KDD 2027__] <span style="text-decoration: underline;">Jiatian Cao</span>, Mengqi Wang, Linyi Cai, __Jinduo Liu*__. MechAtlas: Mechanism-Persistent Evidence for Lag-Specific Time-Series Causal Discovery. _The 33rd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD-27)_, 2027. (<span style="color: red;">CCF A, Acceptance rate=17.8%, Oral</span>)
   * [__AAAI 2027__] <span style="text-decoration: underline;">Jiatian Cao</span>, Mengqi Wang, Linyi Cai, __Jinduo Liu*__. Counterfactual Evidence Distillation for Fine-Grained Multimodal Hallucination Localization. _The Forty-First AAAI Conference on Artificial Intelligence (AAAI-27)_, 2027. (<span style="color: red;">CCF A, Acceptance rate=13.2%</span>)
