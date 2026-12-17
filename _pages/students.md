@@ -31,7 +31,7 @@ redirect_from:
 - **Jinke Wu 吴金科** (2021): **ASOC 2026 (IF: 8.0)**, **国家奖学金**
 - **Xinyi Huang 黄欣怡** (2023): **ACM MM 2026 (CCF A)**, IJCAI 2026 (CCF B), ICIC 2026 (CCF C)
 - **Yifan Wang 王一帆** (2023): 国创项目
-- **Jiatian Cao 曹家天** (2024): **KDD 2027 (CCF A)**, **AAAI2027 (CCF A)**, EMNLP 2026 (CCF B), **北京市自然科学基金本科生启研计划**
+- **Jiatian Cao 曹家天** (2024): **ICLR 2027 (CCF A)**,**KDD 2027 (CCF A)**, **AAAI2027 (CCF A)**, EMNLP 2026 (CCF B), **北京市自然科学基金本科生启研计划**
 - **Jialin Song 宋佳琳** (2024): IEEE BIBM 2025 (CCF B), **北京市自然科学基金本科生启研计划**, 国创项目
 - **Fangzi Zhu 朱方梓** (2025): 星火重点项目
 - TBD
